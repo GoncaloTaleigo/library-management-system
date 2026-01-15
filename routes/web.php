@@ -9,4 +9,10 @@ Route::get('/', function () {
 
 
 Route::get('/signup',[SignupController::class,"show"]);
-Route::post('/signup',[SignupController::class,"store"]);
+Route::post('/signup',[SignupController::class,"register"]);
+
+Route::get("/login",)
+
+Route::get("/dashboard",function(){
+    return view("dashboard");
+})->middleware('auth');
