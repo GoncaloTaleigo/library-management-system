@@ -1,0 +1,22 @@
+header{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+}
+
+header img{
+    width: 300px;
+    height: 100px;
+}
+
+header ul{
+    display: flex;
+    gap: 1rem;
+    align-self: flex-end;
+    list-style: none;
+
+}
+
+header ul li{
+    text-transform: none;
+}
