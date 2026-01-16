@@ -12,6 +12,8 @@
         {{ session('success') }}
     </div>
 @endif
-    
+
+<x-header></x-header>
+
 </body>
 </html>
