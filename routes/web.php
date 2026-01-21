@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\Auth\SignupController;
+use App\Http\Controllers\ProfileController;
 use Doctrine\DBAL\Schema\View;
 use Illuminate\Auth\Events\Login;
 use Illuminate\Support\Facades\Route;
@@ -14,15 +15,16 @@ Route::get('/', function () {
 Route::get('/signup',[SignupController::class,"show"]);
 Route::post('/signup',[SignupController::class,"register"]);
 
-Route::get("/login",[LoginController::class,"show"]);
+Route::get("/login",[LoginController::class,"show"])->name("login");
 Route::post("/login",[LoginController::class,"login"]);
 
 Route::post("/logout",[LoginController::class,"logout"]);
 
-Route::get("/profile",function(){
-    return view("profile");
-});
+Route::get("/profile",[ProfileController::class,"show"])->name("profile");
+Route::post("/profile",[ProfileController::class,""]);
+
+Route::post("/update",[ProfileController::class,"update"]);
 
 Route::get("/dashboard",function(){
     return view("dashboard");
-})->middleware('auth');
+})->middleware('auth')->name("dashboard");
