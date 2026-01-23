@@ -22,7 +22,7 @@
     @auth
         <ul>
             <li><a href="{{ route('dashboard') }}">Dahsboard</a></li>
-            <li><a href="">Issued Books</a></li>
+            <li><a href="{{ route('issuedBooks')}}">Issued Books</a></li>
             <li>Account</li>
             <ul>
                 <li><a href="{{ route('profile') }}">Profile</a></li>
