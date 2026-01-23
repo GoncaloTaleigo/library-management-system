@@ -1,0 +1,20 @@
+
+.book-content{
+    display: flex;
+    justify-content: center;
+}
+.book-content__list{
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+}
+
+.book-content__card{
+    /*display:grid;*/
+   border: 1px solid grey;
+   padding: 1rem;
+}
+
+.col {
+  flex: 1 1 30%;
+}
